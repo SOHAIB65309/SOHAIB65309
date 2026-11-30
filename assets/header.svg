@@ -1,0 +1,18 @@
+<svg width="1200" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V145C1000 195 850 110 600 155C350 200 200 120 0 165V0Z" fill="url(#bg)" />
+  <path d="M0 165C200 120 350 200 600 155C850 110 1000 195 1200 145" stroke="url(#accent)" stroke-width="2" fill="none" />
+  <text x="600" y="78" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">Sohaib Anjum</text>
+  <text x="600" y="114" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Full-Stack Software Engineer &amp; Team Lead  |  SaaS, ERP &amp; POS Architect</text>
+</svg>
