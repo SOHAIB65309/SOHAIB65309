@@ -11,8 +11,8 @@
   <a href="https://github.com/SOHAIB65309?tab=repositories">
     <img src="https://img.shields.io/badge/REPOSITORIES-Explore_Code-111827?style=for-the-badge&logo=github&logoColor=E2E8F0" alt="Repositories" />
   </a>
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  <a href="https://sohaibanjum.my-style.in/#contact">
+    <img src="https://img.shields.io/badge/GET_IN_TOUCH-Portfolio_Contact-111827?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Get in Touch" />
   </a>
 </div>
 
@@ -73,12 +73,5 @@
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SOHAIB65309/SOHAIB65309/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" />
-</div>
-
----
-
-<!-- Footer Wave -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:0F172A,100:090D16&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="https://raw.githubusercontent.com/SOHAIB65309/SOHAIB65309/output/github-contribution-grid-snake-dark.svg?v=2" alt="Contribution Snake" />
 </div>
