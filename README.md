@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0F172A,100:1E293B&height=180&section=header&text=Sohaib%20Anjum&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%26%20Team%20Lead%20%7C%20SaaS%2C%20ERP%20%26%20POS%20Architect&descAlignY=60&descColor=94A3B8&descSize=15" width="100%" alt="Sohaib Anjum Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Sohaib Anjum Banner" />
 </div>
 
 <!-- Portfolio Hero Card & Quick Actions -->
